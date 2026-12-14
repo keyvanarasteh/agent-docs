@@ -3,6 +3,7 @@ import { createHash } from 'node:crypto';
 import { execFileSync } from 'node:child_process';
 import { existsSync, mkdirSync, readdirSync, readFileSync, statSync, writeFileSync } from 'node:fs';
 import { join, posix, relative, resolve } from 'node:path';
+import { gzipSync } from 'node:zlib';
 
 export const BASE_URL = 'https://id.qrofessor.com/docs/agents';
 export const SKILLS_BASE_URL = 'https://id.qrofessor.com/skills';
@@ -529,13 +530,43 @@ function buildSkills(rootDir, tree, outputs) {
         sha256: sha256Hex(content),
       }));
 
+    let archiveMeta = null;
+    if (manifestFiles.length > 1) {
+      const archiveRel = `dist/skills/${name}.tar.gz`;
+      const archiveBuf = createDeterministicTarGz(
+        [...fileMap.entries()]
+          .sort(([a], [b]) => a.localeCompare(b))
+          .map(([rel, content]) => ({ name: rel, data: Buffer.from(content, 'utf8') }))
+      );
+      const archiveSha = sha256Hex(archiveBuf);
+      outputs.set(archiveRel, archiveBuf);
+      archiveMeta = {
+        file: `${name}.tar.gz`,
+        path: archiveRel,
+        size: archiveBuf.length,
+        sha256: archiveSha,
+      };
+    }
+
     const manifestRel = `dist/skills/${name}.manifest.json`;
     outputs.set(
       manifestRel,
-      JSON.stringify({ name, description, sha256: skillSha, files: manifestFiles }, null, 2) + '\n'
+      JSON.stringify({
+        name,
+        description,
+        sha256: skillSha,
+        ...(archiveMeta ? { archive: archiveMeta } : {}),
+        files: manifestFiles,
+      }, null, 2) + '\n'
     );
 
-    discoverySkills.push({
+    discoverySkills.push(archiveMeta ? {
+      name,
+      type: 'archive',
+      description,
+      url: `${SKILLS_BASE_URL}/${name}/${archiveMeta.file}`,
+      digest: `sha256:${archiveMeta.sha256}`,
+    } : {
       name,
       type: 'skill-md',
       description,
@@ -616,7 +647,15 @@ export function buildAll(rootDir, { check = false } = {}) {
     const diffs = [];
     for (const [rel, expected] of outputs) {
       const full = join(rootDir, rel);
-      if (!existsSync(full) || readFileSync(full, 'utf8') !== expected) {
+      if (!existsSync(full)) {
+        diffs.push(rel);
+        continue;
+      }
+      if (Buffer.isBuffer(expected)) {
+        if (!readFileSync(full).equals(expected)) {
+          diffs.push(rel);
+        }
+      } else if (readFileSync(full, 'utf8') !== expected) {
         diffs.push(rel);
       }
     }
@@ -629,9 +668,45 @@ export function buildAll(rootDir, { check = false } = {}) {
   for (const [rel, content] of outputs) {
     const full = join(rootDir, rel);
     mkdirSync(resolve(full, '..'), { recursive: true });
-    writeFileSync(full, content, 'utf8');
+    if (Buffer.isBuffer(content)) {
+      writeFileSync(full, content);
+    } else {
+      writeFileSync(full, content, 'utf8');
+    }
   }
   return { outputs, changed: true };
+}
+
+function createDeterministicTarGz(entries) {
+  const blocks = [];
+  for (const { name, data } of entries) {
+    const nameBytes = Buffer.from(name, 'utf8');
+    if (nameBytes.length > 100) {
+      throw new Error(`Tar entry name too long (>100 bytes): ${name}`);
+    }
+    const header = Buffer.alloc(512, 0);
+    nameBytes.copy(header, 0);
+    header.write('0000644\0', 100, 'ascii');
+    header.write('0000000\0', 108, 'ascii');
+    header.write('0000000\0', 116, 'ascii');
+    header.write(data.length.toString(8).padStart(11, '0') + '\0', 124, 'ascii');
+    header.write('00000000000\0', 136, 'ascii');
+    header.fill(0x20, 148, 156); // checksum placeholder
+    header.write('0', 156, 'ascii');
+    header.write('ustar\0', 257, 'ascii');
+    header.write('00', 263, 'ascii');
+    let sum = 0;
+    for (let i = 0; i < 512; i++) sum += header[i];
+    header.write(sum.toString(8).padStart(6, '0') + '\0 ', 148, 'ascii');
+    blocks.push(header);
+    blocks.push(data);
+    const rem = data.length % 512;
+    if (rem !== 0) {
+      blocks.push(Buffer.alloc(512 - rem, 0));
+    }
+  }
+  blocks.push(Buffer.alloc(1024, 0));
+  return gzipSync(Buffer.concat(blocks), { level: 9 });
 }
 
 if (import.meta.url === `file://${process.argv[1]}`) {

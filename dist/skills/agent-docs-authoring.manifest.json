@@ -2,6 +2,12 @@
   "name": "agent-docs-authoring",
   "description": "Author, structure, and validate docs and skills in keyvanarasteh/agent-docs. Use when adding or editing docs/*.md, links.yaml, sections, v1 aliases, or skills/ in the Q-ID documentation catalog.",
   "sha256": "60870b3056cf2558df58e1a9e6c9d3d71667416724af012acf4574c2bb2e627d",
+  "archive": {
+    "file": "agent-docs-authoring.tar.gz",
+    "path": "dist/skills/agent-docs-authoring.tar.gz",
+    "size": 1110,
+    "sha256": "f5cf587373d19e7b54d6e6ff20aac0253b7bc525fcc4d62e0849fbbb4a5ddf15"
+  },
   "files": [
     {
       "path": ".cursorrules",

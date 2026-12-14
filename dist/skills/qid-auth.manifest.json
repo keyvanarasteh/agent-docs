@@ -2,6 +2,12 @@
   "name": "qid-auth",
   "description": "Add Q-ID OpenID Connect / OAuth 2.1 sign-in, token verification, RBAC role/permission checks, and step-up MFA to Cloudflare Workers, tgcloud, SvelteKit, Astro, Node/Bun, Svelte SPA/Tauri, or MCP servers. Use when implementing auth, login, JWT verification, or protected-resource metadata for Qrofessor / id.qrofessor.com.",
   "sha256": "524b191c5f31cf1130cfb1a79c08fc1cb559452e3b9d870ff4fc05122a19fa89",
+  "archive": {
+    "file": "qid-auth.tar.gz",
+    "path": "dist/skills/qid-auth.tar.gz",
+    "size": 6500,
+    "sha256": "4a8c6523cd895df17d2adf5b4c253e03fd5ae93877567e4211b4851711b98fcb"
+  },
   "files": [
     {
       "path": ".cursorrules",

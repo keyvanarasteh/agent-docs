@@ -3,17 +3,17 @@
   "skills": [
     {
       "name": "agent-docs-authoring",
-      "type": "skill-md",
+      "type": "archive",
       "description": "Author, structure, and validate docs and skills in keyvanarasteh/agent-docs. Use when adding or editing docs/*.md, links.yaml, sections, v1 aliases, or skills/ in the Q-ID documentation catalog.",
-      "url": "https://id.qrofessor.com/skills/agent-docs-authoring/SKILL.md",
-      "digest": "sha256:60870b3056cf2558df58e1a9e6c9d3d71667416724af012acf4574c2bb2e627d"
+      "url": "https://id.qrofessor.com/skills/agent-docs-authoring/agent-docs-authoring.tar.gz",
+      "digest": "sha256:f5cf587373d19e7b54d6e6ff20aac0253b7bc525fcc4d62e0849fbbb4a5ddf15"
     },
     {
       "name": "qid-auth",
-      "type": "skill-md",
+      "type": "archive",
       "description": "Add Q-ID OpenID Connect / OAuth 2.1 sign-in, token verification, RBAC role/permission checks, and step-up MFA to Cloudflare Workers, tgcloud, SvelteKit, Astro, Node/Bun, Svelte SPA/Tauri, or MCP servers. Use when implementing auth, login, JWT verification, or protected-resource metadata for Qrofessor / id.qrofessor.com.",
-      "url": "https://id.qrofessor.com/skills/qid-auth/SKILL.md",
-      "digest": "sha256:524b191c5f31cf1130cfb1a79c08fc1cb559452e3b9d870ff4fc05122a19fa89"
+      "url": "https://id.qrofessor.com/skills/qid-auth/qid-auth.tar.gz",
+      "digest": "sha256:4a8c6523cd895df17d2adf5b4c253e03fd5ae93877567e4211b4851711b98fcb"
     }
   ]
 }

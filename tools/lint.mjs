@@ -153,8 +153,13 @@ export function lintAll(rootDir, { isPrivate = false } = {}) {
         errors.push('dist/agent-skills-index.json skills must be an array');
       } else {
         for (const s of idx.skills) {
-          if (!s.name || !s.type || !s.description || !s.url || !/^sha256:[a-f0-9]{64}$/.test(String(s.digest || ''))) {
+          if (!s.name || !['skill-md', 'archive'].includes(s.type) || !s.description || !s.url || !/^sha256:[a-f0-9]{64}$/.test(String(s.digest || ''))) {
             errors.push(`Invalid skill discovery entry in agent-skills-index.json: ${s.name || '(unnamed)'}`);
+          } else if (s.type === 'archive') {
+            const archivePath = join(rootDir, 'dist', 'skills', `${s.name}.tar.gz`);
+            if (!existsSync(archivePath)) {
+              errors.push(`Missing archive for skill "${s.name}": dist/skills/${s.name}.tar.gz`);
+            }
           }
         }
       }
