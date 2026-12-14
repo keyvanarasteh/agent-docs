@@ -1,7 +1,7 @@
 {
   "version": 2,
   "baseUrl": "https://id.qrofessor.com/docs/agents",
-  "generated": "2026-12-14T00:00:00Z",
+  "generated": "2026-12-15T00:00:00Z",
   "source": {
     "repo": "keyvanarasteh/agent-docs"
   },
@@ -17,7 +17,7 @@
         "file": "docs/guides/_index.md"
       },
       "sha256": "1468dec62359d3febabdf50133e43d83245927d932bce145ec11e9eb7520ac4a",
-      "updated": "2026-12-14",
+      "updated": "2026-12-15",
       "children": [
         {
           "kind": "doc",
@@ -33,7 +33,7 @@
             "file": "docs/guides/agent-docs.md"
           },
           "sha256": "71f5608dbde5eb4602788a1d49d47b418e0a9dda904451cf3ce10f7e537fe167",
-          "updated": "2026-12-14"
+          "updated": "2026-12-15"
         }
       ]
     },
@@ -48,7 +48,7 @@
         "file": "docs/packages/_index.md"
       },
       "sha256": "019467bd0d6e2d62d2b4ebdd9cfef779df5f1da96cf04b43e060a425bb4cd281",
-      "updated": "2026-12-14",
+      "updated": "2026-12-15",
       "children": [
         {
           "kind": "doc",
@@ -64,7 +64,7 @@
             "file": "docs/packages/astro.md"
           },
           "sha256": "c3a13ac71e0926760588d09fef50a53b7836c2621a30956ab8531a12658acf27",
-          "updated": "2026-12-14"
+          "updated": "2026-12-15"
         },
         {
           "kind": "doc",
@@ -80,7 +80,7 @@
             "file": "docs/packages/core.md"
           },
           "sha256": "b420fb8d5951c125ab5a53c1c6618fba39cbf12934972d4372cc7b2eb250242b",
-          "updated": "2026-12-14"
+          "updated": "2026-12-15"
         },
         {
           "kind": "doc",
@@ -96,7 +96,7 @@
             "file": "docs/packages/mcp.md"
           },
           "sha256": "67a5dff957f091882505d08f014135d59cfa74d313d533f51f9dae46fcd75d12",
-          "updated": "2026-12-14"
+          "updated": "2026-12-15"
         },
         {
           "kind": "doc",
@@ -112,7 +112,7 @@
             "file": "docs/packages/node.md"
           },
           "sha256": "08d372e52b1effed4e0342c5c3d10fd385f21e4536a1406b557537b80953914b",
-          "updated": "2026-12-14"
+          "updated": "2026-12-15"
         },
         {
           "kind": "doc",
@@ -128,7 +128,7 @@
             "file": "docs/packages/svelte.md"
           },
           "sha256": "5f5537dd20f471c1472a9916815c7d053354645ac1c256d2a731e843926a861d",
-          "updated": "2026-12-14"
+          "updated": "2026-12-15"
         },
         {
           "kind": "doc",
@@ -144,7 +144,7 @@
             "file": "docs/packages/sveltekit.md"
           },
           "sha256": "f7284932b47d97d473e0d3cd1ba90e125c81cd91fba93a5acfca56680a731a8d",
-          "updated": "2026-12-14"
+          "updated": "2026-12-15"
         },
         {
           "kind": "doc",
@@ -160,7 +160,7 @@
             "file": "docs/packages/tgcloud.md"
           },
           "sha256": "9629a5d0c611c0f7b8dc55c3fb99f96954648f8e9c3c69ec4878ed75f0aa31f6",
-          "updated": "2026-12-14"
+          "updated": "2026-12-15"
         },
         {
           "kind": "doc",
@@ -176,7 +176,7 @@
             "file": "docs/packages/verify.md"
           },
           "sha256": "8fe97e833b00ac7f5cb50e1470a1502eb8d25f00727696af111ba6b2b8c16c04",
-          "updated": "2026-12-14"
+          "updated": "2026-12-15"
         },
         {
           "kind": "doc",
@@ -192,7 +192,7 @@
             "file": "docs/packages/workers.md"
           },
           "sha256": "d9753184d86276c87299da577671763dcd8498fa2927d56ea6220db84f60f67b",
-          "updated": "2026-12-14",
+          "updated": "2026-12-15",
           "children": [
             {
               "kind": "section",
@@ -230,7 +230,7 @@
         "file": "docs/qid/_index.md"
       },
       "sha256": "dcf991f1a16bacc671c90e2235aaaca27698c57cf88612a1aef440c9823e1dee",
-      "updated": "2026-12-14",
+      "updated": "2026-12-15",
       "children": [
         {
           "kind": "section",
@@ -275,7 +275,7 @@
             "file": "docs/qid/passkeys.md"
           },
           "sha256": "cd160083b3eded3fb02481ed2832b8296be2d87ed9be37ec5ac114a75da3f133",
-          "updated": "2026-12-14"
+          "updated": "2026-12-15"
         },
         {
           "kind": "doc",
@@ -288,7 +288,7 @@
             "file": "docs/qid/scopes-and-roles.md"
           },
           "sha256": "ab9d698ad67b3a981258184f4e18b20031da5ea124728332f0e8c2dc420789c6",
-          "updated": "2026-12-14"
+          "updated": "2026-12-15"
         },
         {
           "kind": "doc",
@@ -303,7 +303,7 @@
             "file": "docs/qid/two-factor.md"
           },
           "sha256": "0d685d3e0e6fe09921ef677340476f1c2bb1849355354a619aa8831da2831425",
-          "updated": "2026-12-14"
+          "updated": "2026-12-15"
         }
       ]
     },
@@ -318,7 +318,7 @@
         "file": "docs/repos/_index.md"
       },
       "sha256": "93903d9477bd07df23939999c395adb8295ea6a2fdf677f8d1b9c2706724c538",
-      "updated": "2026-12-14",
+      "updated": "2026-12-15",
       "children": []
     }
   ]
