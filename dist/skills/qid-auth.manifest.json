@@ -5,8 +5,8 @@
   "archive": {
     "file": "qid-auth.tar.gz",
     "path": "dist/skills/qid-auth.tar.gz",
-    "size": 6500,
-    "sha256": "4a8c6523cd895df17d2adf5b4c253e03fd5ae93877567e4211b4851711b98fcb"
+    "size": 7187,
+    "sha256": "3e358b88574e6320f6fe5750cd62d7b4cbc866192679dd02882d201631341c9d"
   },
   "files": [
     {
@@ -36,8 +36,8 @@
     {
       "path": "references/concepts.md",
       "kind": "reference",
-      "size": 2744,
-      "sha256": "cb17e7876b19faf163e94c653eb334c25a4105b623509617c4c752a6d37202a0"
+      "size": 3192,
+      "sha256": "afc963610a8911b6175c9cd90c76191a488714da643b6d7551835075629440d0"
     },
     {
       "path": "references/core.md",

@@ -332,16 +332,23 @@ STOP. Your knowledge of Q-ID endpoints, scopes, or SDK exports may be outdated. 
 
 Add this to any Cloudflare Worker, SvelteKit, Astro, Node, or `tgcloud` repo's `AGENTS.md`:
 
-```markdown
-## Q-ID Auth
+````markdown
+## Q-ID auth
 
-STOP. Fetch current Q-ID docs before editing auth code:
-- Index: https://id.qrofessor.com/llms.txt
-- Scopes & RBAC: https://id.qrofessor.com/docs/agents/qid/scopes-and-roles.md
-- Workers: https://id.qrofessor.com/docs/agents/packages/workers.md
-- Telegram Serverless: https://id.qrofessor.com/docs/agents/packages/tgcloud.md
+STOP. Your knowledge of Q-ID and the @keyvanarasteh/qid-* packages may be outdated.
+Before writing auth code:
+
+1. If a qid package is installed, read `node_modules/@keyvanarasteh/qid-<pkg>/docs/` first:
+   it matches the installed version.
+2. Otherwise fetch https://id.qrofessor.com/llms.txt, or use the MCP server
+   `https://id.qrofessor.com/mcp/docs`: call `list-sections` first, then `get-documentation`
+   for every relevant path in one call, then `qid-config-check` until it reports no problems.
+3. Skill: `npx skills add keyvanarasteh/agent-docs --skill qid-auth`.
+
+- If the app checks roles or permissions, read https://id.qrofessor.com/docs/agents/qid/scopes-and-roles.md
+- If the app is an MCP server, read https://id.qrofessor.com/docs/agents/packages/mcp.md
 - Issuer: https://id.qrofessor.com
-```
+````
 
 ## Installing Private Packages
 
