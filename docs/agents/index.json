@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "baseUrl": "https://id.qrofessor.com/docs/agents",
+  "entries": [
+    {
+      "slug": "qid",
+      "title": "Q-ID Overview",
+      "description": "Q-ID OpenID Connect / OAuth 2.1 issuer, endpoints, and consumer AGENTS.md snippet",
+      "repo": "keyvanarasteh/agent-docs",
+      "branch": "master",
+      "path": "docs/agents/qid.md"
+    },
+    {
+      "slug": "qid-verify",
+      "title": "@keyvanarasteh/qid-verify",
+      "description": "WebCrypto JWT/JWKS verifier, logout replay store, hasRole, and hasPermission",
+      "repo": "keyvanarasteh/agent-docs",
+      "branch": "master",
+      "path": "docs/agents/qid-verify.md"
+    },
+    {
+      "slug": "qid-core",
+      "title": "@keyvanarasteh/qid-core",
+      "description": "PKCE OAuth/OIDC client, session stores, and createQidSessionHelper lifecycle",
+      "repo": "keyvanarasteh/agent-docs",
+      "branch": "master",
+      "path": "docs/agents/qid-core.md"
+    },
+    {
+      "slug": "qid-workers",
+      "title": "@keyvanarasteh/qid-workers",
+      "description": "Cloudflare Workers Q-ID verifier, KV session/replay stores, and RBAC middleware",
+      "repo": "keyvanarasteh/agent-docs",
+      "branch": "master",
+      "path": "docs/agents/qid-workers.md"
+    },
+    {
+      "slug": "qid-tgcloud",
+      "title": "@keyvanarasteh/qid-tgcloud",
+      "description": "Telegram Serverless (tgcloud) ephemeral Q-ID client and initData token exchange",
+      "repo": "keyvanarasteh/agent-docs",
+      "branch": "master",
+      "path": "docs/agents/qid-tgcloud.md"
+    },
+    {
+      "slug": "qid-svelte",
+      "title": "@keyvanarasteh/qid-svelte",
+      "description": "Svelte SPA / Tauri public Q-ID client and reactive session store",
+      "repo": "keyvanarasteh/agent-docs",
+      "branch": "master",
+      "path": "docs/agents/qid-svelte.md"
+    },
+    {
+      "slug": "qid-sveltekit",
+      "title": "@keyvanarasteh/qid-sveltekit",
+      "description": "SvelteKit createQidHandle hooks, /auth/* routes, and RBAC session checks",
+      "repo": "keyvanarasteh/agent-docs",
+      "branch": "master",
+      "path": "docs/agents/qid-sveltekit.md"
+    },
+    {
+      "slug": "qid-astro",
+      "title": "@keyvanarasteh/qid-astro",
+      "description": "Astro SSR createAstroQid handlers, cookies, RBAC, and RP-initiated logout",
+      "repo": "keyvanarasteh/agent-docs",
+      "branch": "master",
+      "path": "docs/agents/qid-astro.md"
+    },
+    {
+      "slug": "qid-node",
+      "title": "@keyvanarasteh/qid-node",
+      "description": "Node/Bun file and AES-256-GCM cookie session stores, device flow, and Bearer auth",
+      "repo": "keyvanarasteh/agent-docs",
+      "branch": "master",
+      "path": "docs/agents/qid-node.md"
+    },
+    {
+      "slug": "qid-mcp",
+      "title": "@keyvanarasteh/qid-mcp",
+      "description": "MCP server RFC 9728 protected resource metadata and Bearer at+jwt verification",
+      "repo": "keyvanarasteh/agent-docs",
+      "branch": "master",
+      "path": "docs/agents/qid-mcp.md"
+    },
+    {
+      "slug": "agent-docs",
+      "title": "Agent Docs Guide",
+      "description": "How to add, edit, or link AGENTS.md docs without a core-api PR",
+      "repo": "keyvanarasteh/agent-docs",
+      "branch": "master",
+      "path": "docs/agents/agent-docs.md"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+# Q-ID & Platform Agent Docs
+
+> Fetchable `AGENTS.md`-style references for Q-ID (`https://id.qrofessor.com`) and `@keyvanarasteh/qid-*` (`0.2.0`).
+
+- [Q-ID Overview](https://id.qrofessor.com/docs/agents/qid.md): Issuer endpoints, scopes, RBAC claims, and consumer `AGENTS.md` snippet
+- [@keyvanarasteh/qid-verify](https://id.qrofessor.com/docs/agents/qid-verify.md): WebCrypto JWT/JWKS verifier, `hasRole`, `hasPermission`
+- [@keyvanarasteh/qid-core](https://id.qrofessor.com/docs/agents/qid-core.md): PKCE client, session stores, `createQidSessionHelper`
+- [@keyvanarasteh/qid-workers](https://id.qrofessor.com/docs/agents/qid-workers.md): Cloudflare Workers verifier, KV stores, `requiredRoles`/`requiredPermissions`
+- [@keyvanarasteh/qid-tgcloud](https://id.qrofessor.com/docs/agents/qid-tgcloud.md): Telegram Serverless (`tgcloud`) ephemeral helper & `initData` exchange
+- [@keyvanarasteh/qid-svelte](https://id.qrofessor.com/docs/agents/qid-svelte.md): Svelte SPA / Tauri public client & store contract
+- [@keyvanarasteh/qid-sveltekit](https://id.qrofessor.com/docs/agents/qid-sveltekit.md): SvelteKit `createQidHandle` hooks & `/auth/*` routes
+- [@keyvanarasteh/qid-astro](https://id.qrofessor.com/docs/agents/qid-astro.md): Astro SSR `createAstroQid` handlers & RBAC
+- [@keyvanarasteh/qid-node](https://id.qrofessor.com/docs/agents/qid-node.md): Node/Bun file & AES-256-GCM cookie stores + device flow
+- [@keyvanarasteh/qid-mcp](https://id.qrofessor.com/docs/agents/qid-mcp.md): MCP RFC 9728 metadata & Bearer `at+jwt` verifier
+- [Agent Docs Guide](https://id.qrofessor.com/docs/agents/agent-docs.md): How to add, edit, or link `AGENTS.md` docs without a `core-api` PR
