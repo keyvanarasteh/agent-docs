@@ -37,5 +37,5 @@ How to add, edit, or link new `AGENTS.md` docs served at `https://id.qrofessor.c
 ## Edit & Cache Behavior
 
 - `AgentDocsController` caches responses in `sys_get_temp_dir()/qid_agent_docs_cache` and sets `Cache-Control: public, max-age=300` (5 minutes).
-- `keyvanarasteh/agent-docs` is **public**, so no GitHub token is needed in `core-api`. (If you link a private repo in `index.json`, set a read-only `AGENT_DOCS_TOKEN` in `core-api` `.env`.)
-- Env overrides in `core-api`: `AGENT_DOCS_REPO`, `AGENT_DOCS_BRANCH`, `AGENT_DOCS_TOKEN`, `AGENT_DOCS_CACHE_TTL`.
+- `keyvanarasteh/agent-docs` and any repo linked in public `index.json` must be **public**; `AgentDocsController` never sends a GitHub token for public fetches (`AGENT_DOCS_TOKEN` is deprecated and ignored).
+- Env overrides in `core-api`: `AGENT_DOCS_REPO`, `AGENT_DOCS_BRANCH`, `AGENT_DOCS_CACHE_TTL`.
