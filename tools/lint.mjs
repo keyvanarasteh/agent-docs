@@ -43,8 +43,9 @@ export function lintAll(rootDir, { isPrivate = false } = {}) {
         if (!n.heading) errors.push(`Missing heading on section ${n.path}`);
       } else {
         if (!n.title) errors.push(`Missing title on ${n.path}`);
+        const maxDesc = n.kind === 'skill' ? 1024 : 250;
         if (!n.description) errors.push(`Missing description on ${n.path}`);
-        else if (n.description.length > 250) errors.push(`Description > 250 chars on ${n.path} (${n.description.length})`);
+        else if (n.description.length > maxDesc) errors.push(`Description > ${maxDesc} chars on ${n.path} (${n.description.length})`);
       }
       if (n.kind === 'doc' && !n.use_cases) {
         errors.push(`Missing use_cases on doc ${n.path}`);
@@ -92,6 +93,70 @@ export function lintAll(rootDir, { isPrivate = false } = {}) {
       const resolved = resolve(dirname(file), target);
       if (!existsSync(resolved)) {
         errors.push(`Broken relative link "${m[1]}" in ${rel}`);
+      }
+    }
+  }
+
+  // Validate skills/
+  const skillsDir = join(rootDir, 'skills');
+  if (existsSync(skillsDir)) {
+    for (const entry of readdirSync(skillsDir, { withFileTypes: true })) {
+      if (!entry.isDirectory() || entry.name.startsWith('.')) continue;
+      const folderName = entry.name;
+      const skillDir = join(skillsDir, folderName);
+      const skillMd = join(skillDir, 'SKILL.md');
+      if (!existsSync(skillMd)) {
+        errors.push(`Skill missing SKILL.md: skills/${folderName}`);
+        continue;
+      }
+      const rawSkill = readFileSync(skillMd, 'utf8');
+      const { data: sData, body: sBody } = parseFrontmatter(rawSkill);
+      if (sData.name !== folderName) errors.push(`Skill name "${sData.name}" must match folder "${folderName}"`);
+      if (!/^[a-z0-9-]+$/.test(String(sData.name || '')) || String(sData.name || '').length > 64) {
+        errors.push(`Invalid skill name "${sData.name}"`);
+      }
+      const sDesc = String(sData.description || '');
+      if (!sDesc) errors.push(`Skill missing description: ${folderName}`);
+      else if (sDesc.length > 1024) errors.push(`Skill description > 1024 chars: ${folderName}`);
+      if (!/##\s+Do not trust your memory/i.test(sBody)) errors.push(`Skill missing "Do not trust your memory": ${folderName}`);
+      if (!/##\s+Routing table/i.test(sBody) || !/Always load/i.test(sBody)) errors.push(`Skill missing routing table: ${folderName}`);
+      if (!isPrivate && sData.metadata?.visibility === 'private') {
+        errors.push(`Public repo cannot contain private skill: ${folderName}`);
+      }
+
+      const refsDir = join(skillDir, 'references');
+      if (existsSync(refsDir)) {
+        for (const rf of readdirSync(refsDir)) {
+          if (!rf.endsWith('.md') || rf === 'lookup.md') continue;
+          const refRaw = readFileSync(join(refsDir, rf), 'utf8');
+          if (!/^>\s*Source:/m.test(refRaw) || !/^>\s*Last changed:/m.test(refRaw)) {
+            errors.push(`Reference missing provenance header: skills/${folderName}/references/${rf}`);
+          }
+        }
+      }
+
+      for (const sf of walkFiles(skillDir)) {
+        const bytes = Buffer.byteLength(readFileSync(sf, 'utf8'), 'utf8');
+        if (bytes > 262144) errors.push(`Skill file exceeds 256 KB: ${relative(rootDir, sf)}`);
+      }
+    }
+
+    const skillsIdxPath = join(rootDir, 'dist', 'agent-skills-index.json');
+    if (!existsSync(skillsIdxPath)) {
+      errors.push('dist/agent-skills-index.json missing; run node tools/build.mjs');
+    } else {
+      const idx = JSON.parse(readFileSync(skillsIdxPath, 'utf8'));
+      if (idx.$schema !== 'https://schemas.agentskills.io/discovery/0.2.0/schema.json') {
+        errors.push('dist/agent-skills-index.json must declare v0.2.0 $schema');
+      }
+      if (!Array.isArray(idx.skills)) {
+        errors.push('dist/agent-skills-index.json skills must be an array');
+      } else {
+        for (const s of idx.skills) {
+          if (!s.name || !s.type || !s.description || !s.url || !/^sha256:[a-f0-9]{64}$/.test(String(s.digest || ''))) {
+            errors.push(`Invalid skill discovery entry in agent-skills-index.json: ${s.name || '(unnamed)'}`);
+          }
+        }
       }
     }
   }

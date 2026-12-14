@@ -1,0 +1,103 @@
+{
+  "name": "qid-auth",
+  "description": "Add Q-ID OpenID Connect / OAuth 2.1 sign-in, token verification, RBAC role/permission checks, and step-up MFA to Cloudflare Workers, tgcloud, SvelteKit, Astro, Node/Bun, Svelte SPA/Tauri, or MCP servers. Use when implementing auth, login, JWT verification, or protected-resource metadata for Qrofessor / id.qrofessor.com.",
+  "sha256": "524b191c5f31cf1130cfb1a79c08fc1cb559452e3b9d870ff4fc05122a19fa89",
+  "files": [
+    {
+      "path": ".cursorrules",
+      "kind": "entry",
+      "size": 2199,
+      "sha256": "48fcbbda68e123526951cad34518c84e68ab35e41c403a5fb41eab492f35d298"
+    },
+    {
+      "path": "AGENTS.md",
+      "kind": "entry",
+      "size": 2199,
+      "sha256": "48fcbbda68e123526951cad34518c84e68ab35e41c403a5fb41eab492f35d298"
+    },
+    {
+      "path": "GEMINI.md",
+      "kind": "entry",
+      "size": 2199,
+      "sha256": "48fcbbda68e123526951cad34518c84e68ab35e41c403a5fb41eab492f35d298"
+    },
+    {
+      "path": "references/astro.md",
+      "kind": "reference",
+      "size": 1002,
+      "sha256": "babb852d09ae7a64f5136136327952032feff3029a856e07707e8ca104dff7b3"
+    },
+    {
+      "path": "references/concepts.md",
+      "kind": "reference",
+      "size": 2744,
+      "sha256": "cb17e7876b19faf163e94c653eb334c25a4105b623509617c4c752a6d37202a0"
+    },
+    {
+      "path": "references/core.md",
+      "kind": "reference",
+      "size": 1826,
+      "sha256": "0c1c2a221c3843ce3672b6189da0b26c23b98fb33cd1258ff72fe3649abdf80c"
+    },
+    {
+      "path": "references/lookup.md",
+      "kind": "reference",
+      "size": 1082,
+      "sha256": "05d1e35308df176ffa1d0a6a87bcf246ad916409280d65534769e520822053ba"
+    },
+    {
+      "path": "references/mcp.md",
+      "kind": "reference",
+      "size": 1285,
+      "sha256": "b60495120f8ca698e8db11d93215b18cbe6e89cde0b3a06b8ba5aad5ca2f1e5d"
+    },
+    {
+      "path": "references/node.md",
+      "kind": "reference",
+      "size": 1283,
+      "sha256": "271e59db062fd8bc973092efa41c277d5c59654c4b04c8286abb81dfb3136619"
+    },
+    {
+      "path": "references/rules-that-bite.md",
+      "kind": "reference",
+      "size": 3064,
+      "sha256": "05e9ecc6b142571ca42b8800381165a2f2e1013186c07c0713590d6552bc1cfe"
+    },
+    {
+      "path": "references/svelte.md",
+      "kind": "reference",
+      "size": 1162,
+      "sha256": "27c9860ff9f7872a699a732215af12476f78008a356974af526b511a8dbb5eaf"
+    },
+    {
+      "path": "references/sveltekit.md",
+      "kind": "reference",
+      "size": 1413,
+      "sha256": "486b0198003fc3fed84fb16a14f89053dddab5a848f211735a5552151dbfc24b"
+    },
+    {
+      "path": "references/tgcloud.md",
+      "kind": "reference",
+      "size": 1473,
+      "sha256": "e5d382fbd15821a397363f80e259628b95efee83f40f8e4949e39c2ece6c9b2a"
+    },
+    {
+      "path": "references/verify.md",
+      "kind": "reference",
+      "size": 1658,
+      "sha256": "6e1aa87d294a6b6e0f9da6e03b31c2e73c9d379668d8c56570ddd785ba759cf9"
+    },
+    {
+      "path": "references/workers.md",
+      "kind": "reference",
+      "size": 1988,
+      "sha256": "11a2184ecacc5d662d4ad6dd898d3a0db339f1b163cd69b010cc69182baa5c46"
+    },
+    {
+      "path": "SKILL.md",
+      "kind": "skill",
+      "size": 2527,
+      "sha256": "524b191c5f31cf1130cfb1a79c08fc1cb559452e3b9d870ff4fc05122a19fa89"
+    }
+  ]
+}
