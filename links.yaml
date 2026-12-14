@@ -1,0 +1,13 @@
+# External AGENTS.md link nodes (public repositories only).
+# Each entry must reference a repository in AGENT_DOCS_PUBLIC_REPOS.
+# Example:
+# links:
+#   - id: my-repo
+#     path: repos/my-repo
+#     title: My Repo
+#     description: Short one-sentence summary (<= 250 chars).
+#     use_cases: working in my-repo
+#     repo: keyvanarasteh/my-repo
+#     branch: main
+#     file: AGENTS.md
+links: []

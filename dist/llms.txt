@@ -1,0 +1,36 @@
+# Q-ID & Platform Agent Docs
+
+> Fetchable `AGENTS.md`-style references for Q-ID (`https://id.qrofessor.com`) and `@keyvanarasteh/qid-*` (`0.2.0`).
+
+## Guides
+
+- [Guides](https://id.qrofessor.com/docs/agents/guides.md): Task-oriented guides for authoring Q-ID agent docs and integrating Q-ID into apps.
+- [Agent Docs Guide](https://id.qrofessor.com/docs/agents/guides/agent-docs.md): How to add, edit, or link AGENTS.md docs in keyvanarasteh/agent-docs without a core-api PR.
+
+## Packages
+
+- [Packages](https://id.qrofessor.com/docs/agents/packages.md): Platform SDKs and verifiers published under @keyvanarasteh/qid-* on GitHub Packages.
+- [@keyvanarasteh/qid-astro](https://id.qrofessor.com/docs/agents/packages/astro.md): Astro SSR createAstroQid handlers, cookies, RBAC, and RP-initiated logout.
+- [@keyvanarasteh/qid-core](https://id.qrofessor.com/docs/agents/packages/core.md): PKCE OAuth/OIDC client, session stores, and createQidSessionHelper lifecycle.
+- [@keyvanarasteh/qid-mcp](https://id.qrofessor.com/docs/agents/packages/mcp.md): MCP server RFC 9728 protected resource metadata and Bearer at+jwt verification.
+- [@keyvanarasteh/qid-node](https://id.qrofessor.com/docs/agents/packages/node.md): Node/Bun file and AES-256-GCM cookie session stores, device flow, and Bearer auth.
+- [@keyvanarasteh/qid-svelte](https://id.qrofessor.com/docs/agents/packages/svelte.md): Svelte SPA / Tauri public Q-ID client and reactive session store.
+- [@keyvanarasteh/qid-sveltekit](https://id.qrofessor.com/docs/agents/packages/sveltekit.md): SvelteKit createQidHandle hooks, /auth/* routes, and RBAC session checks.
+- [@keyvanarasteh/qid-tgcloud](https://id.qrofessor.com/docs/agents/packages/tgcloud.md): Telegram Serverless (tgcloud) ephemeral Q-ID client and initData token exchange.
+- [@keyvanarasteh/qid-verify](https://id.qrofessor.com/docs/agents/packages/verify.md): WebCrypto JWT/JWKS verifier, logout replay store, hasRole, and hasPermission.
+- [@keyvanarasteh/qid-workers](https://id.qrofessor.com/docs/agents/packages/workers.md): Protect a Cloudflare Worker with Q-ID tokens, KV-backed sessions and role checks.
+
+## Q-ID Overview
+
+- [Q-ID Overview](https://id.qrofessor.com/docs/agents/qid.md): Q-ID OpenID Connect / OAuth 2.1 issuer, discovery endpoints, package registry setup, and consumer AGENTS.md snippet.
+- [Scopes, Roles & Permissions](https://id.qrofessor.com/docs/agents/qid/scopes-and-roles.md): Q-ID access token and ID token claims, RBAC roles/permissions, and hasRole/hasPermission usage.
+
+## Linked Repositories
+
+- [Linked Repositories](https://id.qrofessor.com/docs/agents/repos.md): External repository AGENTS.md documents linked into the Q-ID catalog.
+
+## Optional
+
+- [@keyvanarasteh/qid-workers: Roles and permissions](https://id.qrofessor.com/docs/agents/packages/workers/rbac.md): Read if the Worker checks roles or permissions.
+- [Passkeys (WebAuthn)](https://id.qrofessor.com/docs/agents/qid/passkeys.md): Q-ID WebAuthn passkey configuration, id.qrofessor.com RP ID, user verification, and native handoff. (If the app uses passkeys or native iOS/Android credential handoff, read this.)
+- [Two-Factor & Step-Up MFA](https://id.qrofessor.com/docs/agents/qid/two-factor.md): Require multi-factor authentication (urn:qid:acr:mfa) via acr_values and minAcr enforcement. (If the app enforces MFA or step-up authentication, read this.)

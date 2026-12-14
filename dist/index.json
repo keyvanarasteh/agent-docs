@@ -1,0 +1,325 @@
+{
+  "version": 2,
+  "baseUrl": "https://id.qrofessor.com/docs/agents",
+  "generated": "2026-12-14T00:00:00Z",
+  "source": {
+    "repo": "keyvanarasteh/agent-docs"
+  },
+  "tree": [
+    {
+      "kind": "category",
+      "id": "guides",
+      "path": "guides",
+      "title": "Guides",
+      "description": "Task-oriented guides for authoring Q-ID agent docs and integrating Q-ID into apps.",
+      "use_cases": "learn how to author agent-docs or follow Q-ID integration guides",
+      "source": {
+        "file": "docs/guides/_index.md"
+      },
+      "sha256": "1468dec62359d3febabdf50133e43d83245927d932bce145ec11e9eb7520ac4a",
+      "updated": "2026-12-14",
+      "children": [
+        {
+          "kind": "doc",
+          "id": "agent-docs",
+          "path": "guides/agent-docs",
+          "title": "Agent Docs Guide",
+          "description": "How to add, edit, or link AGENTS.md docs in keyvanarasteh/agent-docs without a core-api PR.",
+          "use_cases": "add a new package doc, link an external repo AGENTS.md, understand public vs private doc rules",
+          "aliases": [
+            "agent-docs"
+          ],
+          "source": {
+            "file": "docs/guides/agent-docs.md"
+          },
+          "sha256": "71f5608dbde5eb4602788a1d49d47b418e0a9dda904451cf3ce10f7e537fe167",
+          "updated": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "kind": "category",
+      "id": "packages",
+      "path": "packages",
+      "title": "Packages",
+      "description": "Platform SDKs and verifiers published under @keyvanarasteh/qid-* on GitHub Packages.",
+      "use_cases": "choose the right @keyvanarasteh/qid-* package for Workers, tgcloud, Svelte, SvelteKit, Astro, Node, or MCP",
+      "source": {
+        "file": "docs/packages/_index.md"
+      },
+      "sha256": "019467bd0d6e2d62d2b4ebdd9cfef779df5f1da96cf04b43e060a425bb4cd281",
+      "updated": "2026-12-14",
+      "children": [
+        {
+          "kind": "doc",
+          "id": "astro",
+          "path": "packages/astro",
+          "title": "@keyvanarasteh/qid-astro",
+          "description": "Astro SSR createAstroQid handlers, cookies, RBAC, and RP-initiated logout.",
+          "use_cases": "add Q-ID sign-in and session checks to an Astro SSR application",
+          "aliases": [
+            "qid-astro"
+          ],
+          "source": {
+            "file": "docs/packages/astro.md"
+          },
+          "sha256": "c3a13ac71e0926760588d09fef50a53b7836c2621a30956ab8531a12658acf27",
+          "updated": "2026-12-14"
+        },
+        {
+          "kind": "doc",
+          "id": "core",
+          "path": "packages/core",
+          "title": "@keyvanarasteh/qid-core",
+          "description": "PKCE OAuth/OIDC client, session stores, and createQidSessionHelper lifecycle.",
+          "use_cases": "build OAuth PKCE flows, manage Q-ID sessions, refresh tokens, run device or Telegram exchange",
+          "aliases": [
+            "qid-core"
+          ],
+          "source": {
+            "file": "docs/packages/core.md"
+          },
+          "sha256": "b420fb8d5951c125ab5a53c1c6618fba39cbf12934972d4372cc7b2eb250242b",
+          "updated": "2026-12-14"
+        },
+        {
+          "kind": "doc",
+          "id": "mcp",
+          "path": "packages/mcp",
+          "title": "@keyvanarasteh/qid-mcp",
+          "description": "MCP server RFC 9728 protected resource metadata and Bearer at+jwt verification.",
+          "use_cases": "protect a Model Context Protocol (MCP) server with Q-ID Bearer auth and RFC 9728 metadata",
+          "aliases": [
+            "qid-mcp"
+          ],
+          "source": {
+            "file": "docs/packages/mcp.md"
+          },
+          "sha256": "67a5dff957f091882505d08f014135d59cfa74d313d533f51f9dae46fcd75d12",
+          "updated": "2026-12-14"
+        },
+        {
+          "kind": "doc",
+          "id": "node",
+          "path": "packages/node",
+          "title": "@keyvanarasteh/qid-node",
+          "description": "Node/Bun file and AES-256-GCM cookie session stores, device flow, and Bearer auth.",
+          "use_cases": "authenticate CLI tools via device flow or protect Node/Bun HTTP servers with Q-ID",
+          "aliases": [
+            "qid-node"
+          ],
+          "source": {
+            "file": "docs/packages/node.md"
+          },
+          "sha256": "08d372e52b1effed4e0342c5c3d10fd385f21e4536a1406b557537b80953914b",
+          "updated": "2026-12-14"
+        },
+        {
+          "kind": "doc",
+          "id": "svelte",
+          "path": "packages/svelte",
+          "title": "@keyvanarasteh/qid-svelte",
+          "description": "Svelte SPA / Tauri public Q-ID client and reactive session store.",
+          "use_cases": "add Q-ID sign-in to a Svelte 5 SPA or Tauri desktop/mobile app",
+          "aliases": [
+            "qid-svelte"
+          ],
+          "source": {
+            "file": "docs/packages/svelte.md"
+          },
+          "sha256": "5f5537dd20f471c1472a9916815c7d053354645ac1c256d2a731e843926a861d",
+          "updated": "2026-12-14"
+        },
+        {
+          "kind": "doc",
+          "id": "sveltekit",
+          "path": "packages/sveltekit",
+          "title": "@keyvanarasteh/qid-sveltekit",
+          "description": "SvelteKit createQidHandle hooks, /auth/* routes, and RBAC session checks.",
+          "use_cases": "add Q-ID server-side auth hooks and /auth/qid routes to a SvelteKit app",
+          "aliases": [
+            "qid-sveltekit"
+          ],
+          "source": {
+            "file": "docs/packages/sveltekit.md"
+          },
+          "sha256": "f7284932b47d97d473e0d3cd1ba90e125c81cd91fba93a5acfca56680a731a8d",
+          "updated": "2026-12-14"
+        },
+        {
+          "kind": "doc",
+          "id": "tgcloud",
+          "path": "packages/tgcloud",
+          "title": "@keyvanarasteh/qid-tgcloud",
+          "description": "Telegram Serverless (tgcloud) ephemeral Q-ID client and initData token exchange.",
+          "use_cases": "authenticate Telegram Mini App or bot endpoints in tgcloud, exchange verified initData for Q-ID tokens",
+          "aliases": [
+            "qid-tgcloud"
+          ],
+          "source": {
+            "file": "docs/packages/tgcloud.md"
+          },
+          "sha256": "9629a5d0c611c0f7b8dc55c3fb99f96954648f8e9c3c69ec4878ed75f0aa31f6",
+          "updated": "2026-12-14"
+        },
+        {
+          "kind": "doc",
+          "id": "verify",
+          "path": "packages/verify",
+          "title": "@keyvanarasteh/qid-verify",
+          "description": "WebCrypto JWT/JWKS verifier, logout replay store, hasRole, and hasPermission.",
+          "use_cases": "verify Q-ID access/ID/logout JWTs, check roles or permissions, cache JWKS",
+          "aliases": [
+            "qid-verify"
+          ],
+          "source": {
+            "file": "docs/packages/verify.md"
+          },
+          "sha256": "8fe97e833b00ac7f5cb50e1470a1502eb8d25f00727696af111ba6b2b8c16c04",
+          "updated": "2026-12-14"
+        },
+        {
+          "kind": "doc",
+          "id": "workers",
+          "path": "packages/workers",
+          "title": "@keyvanarasteh/qid-workers",
+          "description": "Protect a Cloudflare Worker with Q-ID tokens, KV-backed sessions and role checks.",
+          "use_cases": "protect a Worker route, store sessions in KV, require a role or permission",
+          "aliases": [
+            "qid-workers"
+          ],
+          "source": {
+            "file": "docs/packages/workers.md"
+          },
+          "sha256": "d9753184d86276c87299da577671763dcd8498fa2927d56ea6220db84f60f67b",
+          "updated": "2026-12-14",
+          "children": [
+            {
+              "kind": "section",
+              "id": "kv-stores",
+              "path": "packages/workers/kv-stores",
+              "heading": "KV stores",
+              "source": {
+                "file": "docs/packages/workers.md"
+              },
+              "use_cases": "session and logout-replay storage in KV"
+            },
+            {
+              "kind": "section",
+              "id": "rbac",
+              "path": "packages/workers/rbac",
+              "heading": "Roles and permissions",
+              "source": {
+                "file": "docs/packages/workers.md"
+              },
+              "optional": true,
+              "when": "if the Worker checks roles or permissions"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "category",
+      "id": "qid",
+      "path": "qid",
+      "title": "Q-ID Overview",
+      "description": "Q-ID OpenID Connect / OAuth 2.1 issuer, discovery endpoints, package registry setup, and consumer AGENTS.md snippet.",
+      "use_cases": "configure Q-ID issuer endpoints, install private @keyvanarasteh/qid-* packages, add Q-ID instructions to a repo AGENTS.md",
+      "source": {
+        "file": "docs/qid/_index.md"
+      },
+      "sha256": "dcf991f1a16bacc671c90e2235aaaca27698c57cf88612a1aef440c9823e1dee",
+      "updated": "2026-12-14",
+      "children": [
+        {
+          "kind": "section",
+          "id": "issuer-endpoints",
+          "path": "qid/issuer-endpoints",
+          "heading": "Issuer & Endpoints",
+          "source": {
+            "file": "docs/qid/_index.md"
+          },
+          "use_cases": "OIDC discovery, JWKS, and docs URLs for Q-ID"
+        },
+        {
+          "kind": "section",
+          "id": "consumer-snippet",
+          "path": "qid/consumer-snippet",
+          "heading": "Consumer AGENTS.md Snippet",
+          "source": {
+            "file": "docs/qid/_index.md"
+          },
+          "use_cases": "copy-paste Q-ID instructions into an app repo AGENTS.md"
+        },
+        {
+          "kind": "section",
+          "id": "installing-packages",
+          "path": "qid/installing-packages",
+          "heading": "Installing Private Packages",
+          "source": {
+            "file": "docs/qid/_index.md"
+          },
+          "use_cases": "configure .npmrc for GitHub Packages @keyvanarasteh/qid-*"
+        },
+        {
+          "kind": "doc",
+          "id": "passkeys",
+          "path": "qid/passkeys",
+          "title": "Passkeys (WebAuthn)",
+          "description": "Q-ID WebAuthn passkey configuration, id.qrofessor.com RP ID, user verification, and native handoff.",
+          "use_cases": "understand Q-ID passkey RP ID, user verification rules, or native AASA/assetlinks setup",
+          "optional": true,
+          "when": "if the app uses passkeys or native iOS/Android credential handoff",
+          "source": {
+            "file": "docs/qid/passkeys.md"
+          },
+          "sha256": "cd160083b3eded3fb02481ed2832b8296be2d87ed9be37ec5ac114a75da3f133",
+          "updated": "2026-12-14"
+        },
+        {
+          "kind": "doc",
+          "id": "scopes-and-roles",
+          "path": "qid/scopes-and-roles",
+          "title": "Scopes, Roles & Permissions",
+          "description": "Q-ID access token and ID token claims, RBAC roles/permissions, and hasRole/hasPermission usage.",
+          "use_cases": "check user roles or permissions, inspect at+jwt and ID token claims, configure OAuth scopes",
+          "source": {
+            "file": "docs/qid/scopes-and-roles.md"
+          },
+          "sha256": "ab9d698ad67b3a981258184f4e18b20031da5ea124728332f0e8c2dc420789c6",
+          "updated": "2026-12-14"
+        },
+        {
+          "kind": "doc",
+          "id": "two-factor",
+          "path": "qid/two-factor",
+          "title": "Two-Factor & Step-Up MFA",
+          "description": "Require multi-factor authentication (urn:qid:acr:mfa) via acr_values and minAcr enforcement.",
+          "use_cases": "enforce step-up MFA on sensitive routes, request MFA during authorization, check minAcr",
+          "optional": true,
+          "when": "if the app enforces MFA or step-up authentication",
+          "source": {
+            "file": "docs/qid/two-factor.md"
+          },
+          "sha256": "0d685d3e0e6fe09921ef677340476f1c2bb1849355354a619aa8831da2831425",
+          "updated": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "kind": "category",
+      "id": "repos",
+      "path": "repos",
+      "title": "Linked Repositories",
+      "description": "External repository AGENTS.md documents linked into the Q-ID catalog.",
+      "use_cases": "discover external public repo AGENTS.md documentation",
+      "source": {
+        "file": "docs/repos/_index.md"
+      },
+      "sha256": "93903d9477bd07df23939999c395adb8295ea6a2fdf677f8d1b9c2706724c538",
+      "updated": "2026-12-14",
+      "children": []
+    }
+  ]
+}
